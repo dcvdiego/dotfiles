@@ -311,6 +311,8 @@ export EDITOR=nvim
 export FONOA_GITHUB_LOGIN=dcvdiego
 # Secrets live in ~/.config/zsh/secrets.zsh (unmanaged, excluded via .chezmoiignore)
 [ -f "$HOME/.config/zsh/secrets.zsh" ] && source "$HOME/.config/zsh/secrets.zsh"
+# Capture: j (vault inbox) and t (Vikunja task). See ~/.config/zsh/capture.zsh
+[ -f "$HOME/.config/zsh/capture.zsh" ] && source "$HOME/.config/zsh/capture.zsh"
 export GOPRIVATE=github.com/Fonoa-Tech/*
 export PATH="$HOME/.local/bin:$PATH"
 command -v go >/dev/null 2>&1 && export PATH="$(go env GOBIN):$PATH"
